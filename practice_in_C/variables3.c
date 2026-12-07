@@ -4,9 +4,14 @@
 int main(void)
 {
     int i;  //holds signed integers
-    float f; //holds floating point numbers
+    double f; //holds floating point numbers
 
-    printf(" Hello, World!\n"); 
+    i = 2;
+    f = 3.14;
+    char *s = "Hello, World!"; //char * ("char pointer") is a string
+
+    printf("%s i = %d and f = %f!\n", s, i, f);
+    
 
     bool x = true;
 
